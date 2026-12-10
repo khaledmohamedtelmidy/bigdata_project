@@ -1,0 +1,17 @@
+== 2026-12-10 13:07:43 UTC namespace=user-k-mohamedtelmidy-ece
+decade oxygen         raw        gold  check
+  1950  False     2/11        2/11     OK
+  1950   True     7/16        7/16     OK
+  1960  False     1/10        1/10     OK
+  1960   True     3/9         3/9      OK
+  1970  False     8/45        8/45     OK
+  1970   True    43/58       43/58     OK
+  1980  False   131/372     131/372    OK
+  1980   True    79/151      79/151    OK
+  1990  False   271/601     271/601    OK
+  1990   True   270/374     270/374    OK
+  2000  False   419/997     419/997    OK
+  2000   True   796/971     796/971    OK
+  2010  False   226/864     226/864    OK
+  2010   True  1005/1188   1005/1188   OK
+VERIFICATION PASSED

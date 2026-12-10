@@ -1,0 +1,5 @@
+== 2026-12-10 13:07:45 UTC namespace=user-k-mohamedtelmidy-ece
+duckdb silver: 10363 rows, 5580 successes
+spark  silver: 10363 rows, 5580 successes
+same result: True
+duckdb time over 5 runs: median 0.330 s, min 0.289 s
