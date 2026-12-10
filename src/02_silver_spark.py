@@ -23,7 +23,12 @@ from pyspark.sql.types import StringType, StructField, StructType
 BUCKET = os.environ.get("LAB_BUCKET_NAME") or os.environ.get("KUBERNETES_NAMESPACE")
 ROOT = os.environ.get("DATA_ROOT", f"s3a://{BUCKET}/himalaya")
 
-builder = SparkSession.builder.appName("himalaya-silver").master("local[*]")
+# The Onyxia service is limited to 2 GiB of memory: a small driver is enough for 1.4 MB
+builder = (
+    SparkSession.builder.appName("himalaya-silver").master("local[*]")
+    .config("spark.driver.memory", os.environ.get("SPARK_DRIVER_MEMORY", "512m"))
+    .config("spark.sql.shuffle.partitions", "4")
+)
 if ROOT.startswith("s3a://"):
     builder = (
         builder.config("spark.hadoop.fs.s3a.endpoint", f"https://{os.environ['AWS_S3_ENDPOINT']}")
