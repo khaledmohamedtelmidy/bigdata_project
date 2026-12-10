@@ -1,0 +1,13 @@
+== 2026-12-10 13:05:49 UTC namespace=user-k-mohamedtelmidy-ece
+bronze_peaks                 468
+silver_expeditions           10363
+silver_peaks                 468
+quarantine_unknown_peak      1
+duplicated_expedition_id     1
+highpoint_above_peak         49
+missing_basecamp_date        1095
+missing_highpoint_m          463
+members_zero                 48
+not_attempted                405
+season_unknown               2
+silver written to s3a://user-k-mohamedtelmidy-ece/himalaya/silver in 41.1 s

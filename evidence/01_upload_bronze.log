@@ -1,0 +1,9 @@
+Completed 1.0 MiB/1.3 MiB (7.1 MiB/s) with 1 file(s) remainingCompleted 1.3 MiB/1.3 MiB (8.9 MiB/s) with 1 file(s) remainingupload: data/bronze/expeditions.csv to s3://user-k-mohamedtelmidy-ece/himalaya/bronze/expeditions.csv
+Completed 28.6 KiB/28.6 KiB (169.0 KiB/s) with 1 file(s) remainingupload: data/bronze/peaks.csv to s3://user-k-mohamedtelmidy-ece/himalaya/bronze/peaks.csv
+10caf3cc17116ddf5a4dff1ba3382986  data/bronze/expeditions.csv
+3699b375d69918d5d0196e5569114bef  data/bronze/peaks.csv
+1.4M	data/bronze/expeditions.csv
+32K	data/bronze/peaks.csv
+1.4M	total
+2026-12-10 12:58:46    1372293 expeditions.csv
+2026-12-10 12:58:48      29251 peaks.csv
