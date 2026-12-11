@@ -1,6 +1,6 @@
 # Himalayan expeditions: does bottled oxygen make the difference?
 
-**Authors**: MOHAMED TELMIDY Khaled — <NOM2> <Prénom2> (ECE ING4, Gr06)
+**Authors**: MOHAMED TELMIDY Khaled — RAMAKAVELO Henintsoa (ECE ING4, Gr06)
 
 ## Prerequisites
 
