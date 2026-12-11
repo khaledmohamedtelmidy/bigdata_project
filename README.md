@@ -54,3 +54,13 @@ Each step overwrites its output, so any step can be rerun alone. If a step fails
 script, then the `eval` line) and rerun the step. `DATA_ROOT=./data` runs the pipeline on local
 files instead of S3. Screenshots of each step are in `evidence/`; `k8s/` is empty because the
 pipeline runs inside the Onyxia service, without additional Kubernetes resources.
+
+## Evidence
+
+| File | What it shows |
+|---|---|
+| `01_bronze_upload_s3.jpg` | Upload of the 2 raw CSV files to `bronze/` (md5, sizes, S3 listing) |
+| `02_spark_silver_trace.jpg` | Spark silver run: row counts and data-quality rules |
+| `03_duckdb_gold_trace.jpg` | DuckDB gold run: 8000 m / oxygen table written to S3 |
+| `04_verification_and_benchmark.jpg` | Independent check (`VERIFICATION PASSED`) and DuckDB vs Spark benchmark |
+| `05_s3_bucket_raw_and_processed.jpg` | Bucket content: raw (bronze) and processed (silver, quarantine, gold) |
